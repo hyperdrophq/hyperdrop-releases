@@ -11,11 +11,11 @@ where the apps download and update from. The server is open source at
 
 | Build | On the site |
 |---|---|
-| [HyperDrop for Mac 1.8.16 (81)](https://github.com/hyperdrophq/hyperdrop-releases/releases/tag/mac-1.8.16-81) | [gethyperdrop.com/downloads/macos/](https://gethyperdrop.com/downloads/macos/) |
-| [HyperDrop for Windows 1.8.16 (65)](https://github.com/hyperdrophq/hyperdrop-releases/releases/tag/windows-1.8.16-65) | [gethyperdrop.com/downloads/windows/](https://gethyperdrop.com/downloads/windows/) |
-| [HyperDrop for Linux 1.8.16 (58)](https://github.com/hyperdrophq/hyperdrop-releases/releases/tag/linux-1.8.16-58) | [gethyperdrop.com/downloads/linux/](https://gethyperdrop.com/downloads/linux/) |
+| [HyperDrop for Mac 1.8.17 (82)](https://github.com/hyperdrophq/hyperdrop-releases/releases/tag/mac-1.8.17-82) | [gethyperdrop.com/downloads/macos/](https://gethyperdrop.com/downloads/macos/) |
+| [HyperDrop for Windows 1.8.17 (66)](https://github.com/hyperdrophq/hyperdrop-releases/releases/tag/windows-1.8.17-66) | [gethyperdrop.com/downloads/windows/](https://gethyperdrop.com/downloads/windows/) |
+| [HyperDrop for Linux 1.8.17 (59)](https://github.com/hyperdrophq/hyperdrop-releases/releases/tag/linux-1.8.17-59) | [gethyperdrop.com/downloads/linux/](https://gethyperdrop.com/downloads/linux/) |
 | [HyperDrop for Android 1.8.5 (36)](https://github.com/hyperdrophq/hyperdrop-releases/releases/tag/android-1.8.5-36) | [gethyperdrop.com/downloads/android/](https://gethyperdrop.com/downloads/android/) |
-| [HyperDrop command line 1.8.6-1](https://github.com/hyperdrophq/hyperdrop-releases/releases/tag/cli-1.8.6-1) | [gethyperdrop.com/downloads/cli/](https://gethyperdrop.com/downloads/cli/) |
+| [HyperDrop command line 1.8.7-1](https://github.com/hyperdrophq/hyperdrop-releases/releases/tag/cli-1.8.7-1) | [gethyperdrop.com/downloads/cli/](https://gethyperdrop.com/downloads/cli/) |
 | [Server Management 1.7.2 (28)](https://github.com/hyperdrophq/hyperdrop-releases/releases/tag/server-management-1.7.2-28) | [gethyperdrop.com/downloads/server-management/](https://gethyperdrop.com/downloads/server-management/) |
 | [Media extension 1.4.0 (10)](https://github.com/hyperdrophq/hyperdrop-releases/releases/tag/media-extension-1.4.0-10) | [gethyperdrop.com/extensions/media/](https://gethyperdrop.com/extensions/media/) |
 | [Screencast extension 1.1.8 (13)](https://github.com/hyperdrophq/hyperdrop-releases/releases/tag/screencast-extension-1.1.8-13) | [gethyperdrop.com/extensions/screencast/](https://gethyperdrop.com/extensions/screencast/) |

@@ -14,7 +14,7 @@ where the apps download and update from. The server is open source at
 | [HyperDrop for Mac 1.12.1 (97)](https://github.com/hyperdrophq/hyperdrop-releases/releases/tag/mac-1.12.1-97) | [gethyperdrop.com/downloads/macos/](https://gethyperdrop.com/downloads/macos/) |
 | [HyperDrop for Windows 1.12.1 (82)](https://github.com/hyperdrophq/hyperdrop-releases/releases/tag/windows-1.12.1-82) | [gethyperdrop.com/downloads/windows/](https://gethyperdrop.com/downloads/windows/) |
 | [HyperDrop for Linux 1.12.1 (74)](https://github.com/hyperdrophq/hyperdrop-releases/releases/tag/linux-1.12.1-74) | [gethyperdrop.com/downloads/linux/](https://gethyperdrop.com/downloads/linux/) |
-| [HyperDrop for Android 1.12.1 (42)](https://github.com/hyperdrophq/hyperdrop-releases/releases/tag/android-1.12.1-42) | [gethyperdrop.com/downloads/android/](https://gethyperdrop.com/downloads/android/) |
+| [HyperDrop for Android 1.12.2 (43)](https://github.com/hyperdrophq/hyperdrop-releases/releases/tag/android-1.12.2-43) | [gethyperdrop.com/downloads/android/](https://gethyperdrop.com/downloads/android/) |
 | [HyperDrop command line 1.12.0-1](https://github.com/hyperdrophq/hyperdrop-releases/releases/tag/cli-1.12.0-1) | [gethyperdrop.com/downloads/cli/](https://gethyperdrop.com/downloads/cli/) |
 | [Server Management 1.10.0 (32)](https://github.com/hyperdrophq/hyperdrop-releases/releases/tag/server-management-1.10.0-32) | [gethyperdrop.com/downloads/server-management/](https://gethyperdrop.com/downloads/server-management/) |
 | [Media extension 1.4.1 (11)](https://github.com/hyperdrophq/hyperdrop-releases/releases/tag/media-extension-1.4.1-11) | [gethyperdrop.com/extensions/media/](https://gethyperdrop.com/extensions/media/) |

@@ -11,7 +11,7 @@ where the apps download and update from. The server is open source at
 
 | Build | On the site |
 |---|---|
-| [HyperDrop for Mac 1.15.0 (103)](https://github.com/hyperdrophq/hyperdrop-releases/releases/tag/mac-1.15.0-103) | [gethyperdrop.com/downloads/macos/](https://gethyperdrop.com/downloads/macos/) |
+| [HyperDrop for Mac 1.15.1 (104)](https://github.com/hyperdrophq/hyperdrop-releases/releases/tag/mac-1.15.1-104) | [gethyperdrop.com/downloads/macos/](https://gethyperdrop.com/downloads/macos/) |
 | [HyperDrop for Windows 1.15.0 (88)](https://github.com/hyperdrophq/hyperdrop-releases/releases/tag/windows-1.15.0-88) | [gethyperdrop.com/downloads/windows/](https://gethyperdrop.com/downloads/windows/) |
 | [HyperDrop for Linux 1.15.0 (80)](https://github.com/hyperdrophq/hyperdrop-releases/releases/tag/linux-1.15.0-80) | [gethyperdrop.com/downloads/linux/](https://gethyperdrop.com/downloads/linux/) |
 | [HyperDrop for Android 1.15.0 (49)](https://github.com/hyperdrophq/hyperdrop-releases/releases/tag/android-1.15.0-49) | [gethyperdrop.com/downloads/android/](https://gethyperdrop.com/downloads/android/) |

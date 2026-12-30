@@ -11,11 +11,11 @@ where the apps download and update from. The server is open source at
 
 | Build | On the site |
 |---|---|
-| [HyperDrop for Mac 1.17.0 (107)](https://github.com/hyperdrophq/hyperdrop-releases/releases/tag/mac-1.17.0-107) | [gethyperdrop.com/downloads/macos/](https://gethyperdrop.com/downloads/macos/) |
-| [HyperDrop for Windows 1.17.0 (91)](https://github.com/hyperdrophq/hyperdrop-releases/releases/tag/windows-1.17.0-91) | [gethyperdrop.com/downloads/windows/](https://gethyperdrop.com/downloads/windows/) |
-| [HyperDrop for Linux 1.17.0 (83)](https://github.com/hyperdrophq/hyperdrop-releases/releases/tag/linux-1.17.0-83) | [gethyperdrop.com/downloads/linux/](https://gethyperdrop.com/downloads/linux/) |
-| [HyperDrop for Android 1.17.1 (53)](https://github.com/hyperdrophq/hyperdrop-releases/releases/tag/android-1.17.1-53) | [gethyperdrop.com/downloads/android/](https://gethyperdrop.com/downloads/android/) |
-| [HyperDrop command line 1.17.0-1](https://github.com/hyperdrophq/hyperdrop-releases/releases/tag/cli-1.17.0-1) | [gethyperdrop.com/downloads/cli/](https://gethyperdrop.com/downloads/cli/) |
+| [HyperDrop for Mac 1.18.0 (108)](https://github.com/hyperdrophq/hyperdrop-releases/releases/tag/mac-1.18.0-108) | [gethyperdrop.com/downloads/macos/](https://gethyperdrop.com/downloads/macos/) |
+| [HyperDrop for Windows 1.18.0 (92)](https://github.com/hyperdrophq/hyperdrop-releases/releases/tag/windows-1.18.0-92) | [gethyperdrop.com/downloads/windows/](https://gethyperdrop.com/downloads/windows/) |
+| [HyperDrop for Linux 1.18.0 (84)](https://github.com/hyperdrophq/hyperdrop-releases/releases/tag/linux-1.18.0-84) | [gethyperdrop.com/downloads/linux/](https://gethyperdrop.com/downloads/linux/) |
+| [HyperDrop for Android 1.18.0 (54)](https://github.com/hyperdrophq/hyperdrop-releases/releases/tag/android-1.18.0-54) | [gethyperdrop.com/downloads/android/](https://gethyperdrop.com/downloads/android/) |
+| [HyperDrop command line 1.18.0-1](https://github.com/hyperdrophq/hyperdrop-releases/releases/tag/cli-1.18.0-1) | [gethyperdrop.com/downloads/cli/](https://gethyperdrop.com/downloads/cli/) |
 | [Server Management 1.11.0 (33)](https://github.com/hyperdrophq/hyperdrop-releases/releases/tag/server-management-1.11.0-33) | [gethyperdrop.com/downloads/server-management/](https://gethyperdrop.com/downloads/server-management/) |
 | [Media extension 1.4.2 (12)](https://github.com/hyperdrophq/hyperdrop-releases/releases/tag/media-extension-1.4.2-12) | [gethyperdrop.com/extensions/media/](https://gethyperdrop.com/extensions/media/) |
 | [Screencast extension 1.3.2 (17)](https://github.com/hyperdrophq/hyperdrop-releases/releases/tag/screencast-extension-1.3.2-17) | [gethyperdrop.com/extensions/screencast/](https://gethyperdrop.com/extensions/screencast/) |

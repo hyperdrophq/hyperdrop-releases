@@ -12,7 +12,7 @@ where the apps download and update from. The server is open source at
 | Build | On the site |
 |---|---|
 | [HyperDrop for Mac 1.19.0 (110)](https://github.com/hyperdrophq/hyperdrop-releases/releases/tag/mac-1.19.0-110) | [gethyperdrop.com/downloads/macos/](https://gethyperdrop.com/downloads/macos/) |
-| [HyperDrop for Windows 1.19.0 (94)](https://github.com/hyperdrophq/hyperdrop-releases/releases/tag/windows-1.19.0-94) | [gethyperdrop.com/downloads/windows/](https://gethyperdrop.com/downloads/windows/) |
+| [HyperDrop for Windows 1.19.1 (95)](https://github.com/hyperdrophq/hyperdrop-releases/releases/tag/windows-1.19.1-95) | [gethyperdrop.com/downloads/windows/](https://gethyperdrop.com/downloads/windows/) |
 | [HyperDrop for Linux 1.19.0 (86)](https://github.com/hyperdrophq/hyperdrop-releases/releases/tag/linux-1.19.0-86) | [gethyperdrop.com/downloads/linux/](https://gethyperdrop.com/downloads/linux/) |
 | [HyperDrop for Android 1.19.0 (55)](https://github.com/hyperdrophq/hyperdrop-releases/releases/tag/android-1.19.0-55) | [gethyperdrop.com/downloads/android/](https://gethyperdrop.com/downloads/android/) |
 | [HyperDrop command line 1.19.0-1](https://github.com/hyperdrophq/hyperdrop-releases/releases/tag/cli-1.19.0-1) | [gethyperdrop.com/downloads/cli/](https://gethyperdrop.com/downloads/cli/) |
